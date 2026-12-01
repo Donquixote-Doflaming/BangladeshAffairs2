@@ -3,4 +3,4 @@ last update
 
 
 2nd edition
-https://donquixote-doflaming.github.io/BangladeshAffairs1/
+https://donquixote-doflaming.github.io/BangladeshAffairs2
